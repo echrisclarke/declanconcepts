@@ -1,0 +1,12 @@
+# Prefer index.php over index.html
+<IfModule mod_dir.c>
+  DirectoryIndex index.php index.html
+</IfModule>
+
+# Redirect legacy .html requests to .php so bookmarks still work
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(seersucker|egg|tapestry|japanese-designs)\.html$ $1.php [L,R=301]
+</IfModule>

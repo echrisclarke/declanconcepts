@@ -1,0 +1,25 @@
+data/
+uploads/
+private/
+node_modules/
+dist/
+*.db
+*.backup.*
+.env
+# Production secrets — keep locally; copy from config.example.php for new installs
+config.php
+CREDENTIALS.md
+
+# GitHub: omit heavy artwork (PSD/AI/rasters). Live server keeps full files; clone is code-only.
+*.psd
+*.ai
+*.psb
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.gif
+*.webp
+*.svg
